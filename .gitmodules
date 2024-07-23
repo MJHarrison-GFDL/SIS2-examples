@@ -3,7 +3,7 @@
 	url = https://github.com/NOAA-GFDL/MOM6.git
 [submodule "src/SIS2"]
 	path = src/SIS2
-	url = git@github.com:MJHarrison-GFDL/SIS2.git
+	url = git@github.com:NOAA-GFDL/SIS2.git
 [submodule "src/FMS"]
 	path = src/FMS
 	url = https://github.com/NOAA-GFDL/FMS.git
